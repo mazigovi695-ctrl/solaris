@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}img{max-width:100%}*{box-sizing:border-box}</style>
+<title>Лучший Автомобиль 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;600&display=swap">
+<style>
+/* layout: крупный заголовок с номером, приборная строка цифр, причины, паспорт, автор */
+:root{--bg:#17140f;--panel:#221d15;--line:#40372a;--fg:#f3ecdd;--mute:#b3a78f;--gold:#d9bd83;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Manrope,system-ui,sans-serif}
+.wrap{max-width:880px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px}
+h1,h2,.num{font-family:Unbounded,system-ui,sans-serif}
+h1{font-size:clamp(1.8rem,7vw,3.8rem);line-height:1.1;margin:8px 0 16px;color:var(--gold);text-wrap:balance}
+h2{font-size:1.2rem;margin:56px 0 16px}
+p{margin:0;max-width:60ch}.mute{color:var(--mute)}
+.plate{display:inline-flex;margin-top:24px;background:#f4f4f1;color:#111;border:3px solid #111;outline:2px solid #f4f4f1;border-radius:8px;font:800 1.6rem Unbounded,sans-serif}
+.plate span{padding:6px 14px}.plate span+span{border-left:3px solid #111}
+.dash{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.dash div{background:var(--panel);padding:20px}
+.num{display:block;font-size:2rem;color:var(--gold)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.why div{border-top:2px solid var(--gold);padding-top:12px}.why b{display:block;font-size:1.1rem}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:10px 0}
+dt{color:var(--mute)}dd{margin:0;text-align:right}
+.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:var(--panel);padding:14px 16px;margin-top:10px;overflow-wrap:anywhere}
+button{background:none;border:1px solid var(--gold);color:var(--gold);padding:6px 14px;font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--fg)}
+footer{margin-top:48px}
+.gal{columns:2 240px;column-gap:12px}.gal figure{margin:0 0 12px;break-inside:avoid}.gal img{display:block;width:100%}
+.hero{position:relative;height:640px;overflow:hidden;color:#f3ecdd}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:85% 85%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(23,20,15,.92),rgba(23,20,15,.45) 38%,transparent 55%,transparent 80%,#17140f)}
+.hero>div{position:relative;z-index:1;padding:20px}
+.hero .mute{color:#e5dac2}.hero h1{font-size:clamp(1.6rem,6vw,3rem)}.hero .plate{margin-top:16px;font-size:1.1rem}
+</style>
+<main class="wrap">
+<header class="hero"><img src="lights.jpg" alt="Мой Hyundai Solaris вечером под гирляндами"><div>
+<p class="mute">Лучший автомобиль 2026 по версии владельца</p>
+<h1>Hyundai Solaris 2011</h1>
+<p>Бежево-золотой седан, 1.4 литра, автомат. Со мной уже около двух лет.</p>
+<div class="plate" aria-label="Номер Х756ХА 05"><span>Х756ХА</span><span>05</span></div>
+</div></header>
+
+<section class="dash" aria-label="Главные цифры">
+<div><span class="num">107</span>лошадиных сил</div>
+<div><span class="num">6,4</span>л на 100 км, смешанный цикл*</div>
+<div><span class="num">220</span>км/ч максимальная скорость, по словам владельца</div>
+<div><span class="num">454</span>литра багажник</div>
+</section>
+
+<h2>Почему он лучший</h2>
+<div class="why">
+<div><b>Расход</b>Экономный мотор 1.4, на заправке спокойно.</div>
+<div><b>Комфорт</b>Автомат: в пробке и в дальней дороге ехать легко.</div>
+<div><b>Надёжность</b>Машина, на которую я могу положиться.</div>
+<div><b>Скорость</b>107 сил, и на трассе есть запас.</div>
+</div>
+
+<h2>Галерея</h2>
+<div class="gal">
+<figure><img src="plane.jpg" alt="У самолёта Ту-154М" loading="lazy"><figcaption class="mute">У самолёта Ту-154М</figcaption></figure>
+<figure><img src="sea.jpg" alt="У моря" loading="lazy"><figcaption class="mute">У моря</figcaption></figure>
+<figure><img src="trees.jpg" alt="Анфас под деревьями" loading="lazy"><figcaption class="mute">Анфас под деревьями</figcaption></figure>
+<figure><img src="foam.jpg" alt="В пене на мойке" loading="lazy"><figcaption class="mute">В пене на мойке</figcaption></figure>
+<figure><img src="wash.jpg" alt="После мойки" loading="lazy"><figcaption class="mute">После мойки</figcaption></figure>
+<figure><img src="rain.jpg" alt="Мокрый вечер" loading="lazy"><figcaption class="mute">Мокрый вечер</figcaption></figure>
+<figure><img src="night.jpg" alt="Ночная стоянка" loading="lazy"><figcaption class="mute">Ночная стоянка</figcaption></figure>
+</div>
+
+<h2>Паспорт машины</h2>
+<dl>
+<div><dt>Кузов</dt><dd>седан</dd></div>
+<div><dt>Цвет</dt><dd>бежево-золотой</dd></div>
+<div><dt>Двигатель</dt><dd>1.4 л, бензин, 107 л.с.</dd></div>
+<div><dt>Крутящий момент</dt><dd>135 Н·м</dd></div>
+<div><dt>Коробка</dt><dd>автомат, 4 ступени</dd></div>
+<div><dt>Привод</dt><dd>передний</dd></div>
+<div><dt>Разгон 0–100 км/ч*</dt><dd>13,2 с</dd></div>
+<div><dt>Клиренс</dt><dd>160 мм</dd></div>
+</dl>
+<p class="mute">* Паспортные данные модели, а не замеры этой машины.</p>
+
+<h2>Об авторе</h2>
+<p>Мазигов С.А, владелец этого Solaris.</p>
+<div class="contact"><span id="m">Mazigov.100@bk.ru</span><button data-c="m">Скопировать почту</button></div>
+<div class="contact"><span id="t">8 928 063-34-47</span><button data-c="t">Скопировать телефон</button></div>
+<footer class="mute">2026</footer>
+</main>
+<script>
+document.querySelectorAll('button[data-c]').forEach(b=>b.onclick=()=>{
+  const el=document.getElementById(b.dataset.c);
+  const sel=()=>{getSelection().selectAllChildren(el);b.textContent='Выделено, скопируйте'};
+  try{navigator.clipboard.writeText(el.textContent).then(()=>b.textContent='Скопировано',sel)}catch(e){sel()}
+});
+</script>
